@@ -1,1 +1,1 @@
-# lite-browser-release
+# Lite-Browser-Release
