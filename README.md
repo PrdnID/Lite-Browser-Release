@@ -1,6 +1,6 @@
 # Lite Browser
 
-Browser Android ringan dengan **adblock DNS** dan **WARP tunnel khusus browser**. *Clean, Fast, Freedom.*
+Browser Android ringan dengan **adblock DNS** dan **WARP tunnel khusus browser**. *Clean, Light, Free.*
 
 **[Unduh APK terbaru di halaman Releases](../../releases/latest)**
 
