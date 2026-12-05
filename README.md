@@ -8,17 +8,16 @@ Browser Android ringan dengan **adblock DNS** dan **WARP tunnel khusus browser**
 - **Adblock via DNS-over-HTTPS**: pilih AdGuard, AdGuard Family, Mullvad Adblock, Control D, Quad9, atau alamat kustom. Ada daftar blokir dan daftar izin sendiri, serta tombol "Tes server DNS".
 - **WARP tunnel khusus browser**: WireGuard ke Cloudflare WARP tanpa akun, bukan VPN sistem. Bendera negara keluar tampil saat tersambung, dan tunnel menyambung ulang saat pindah Wi-Fi ke data seluler. Bila tunnel putus, halaman gagal dimuat (tidak bocor lewat jaringan asli).
 - **Smart bar** mengambang dengan chip info pintar (cuaca, jam, baterai, adblock, WARP).
-- **PiP dan putar di latar belakang**: musik dan video tetap jalan saat keluar aplikasi.
+- **PiP, Dynamic PiP, dan putar di latar belakang**: musik dan video tetap jalan saat keluar aplikasi.
 - **Tab** sampai 20, tarik ke bawah untuk muat ulang, dan hitungan iklan/pelacak yang diblokir per halaman.
-- **Halaman awal liquid glass** dengan 5 tema dan 32 shortcut situs yang bisa diatur, plus pengaturan bergaya Setelan Android.
-- Halaman **Perangkat**: versi WebView, jaringan, ping langsung dan lewat WARP, serta pemakaian RAM dan CPU.
-
+- **Tema liquid glass** dengan 5 tema dan 32 shortcut situs yang bisa diatur, plus pengaturan bergaya Setelan Android.
 ## Spesifikasi minimal
 - Android 10 (API 29) atau lebih baru
 - HP 64-bit (arm64-v8a atau x86_64); HP 32-bit tidak didukung
 - Android System WebView / Chrome versi terbaru
 - RAM 3 GB atau lebih (disarankan)
 - Koneksi internet
+- Dibuat dan di tes di Pixel 7a (Android 12)
 
 ## Cara pasang
 1. Unduh `app-release.apk` dari halaman [Releases](../../releases/latest).
@@ -34,5 +33,9 @@ Copyright (C) 2026 PrdnID (Nandayoga). Semua hak dilindungi; lihat [`LICENSE`](L
 
 Pustaka pihak ketiga tetap tunduk pada lisensinya masing-masing; daftar lengkap ada di [`NOTICE`](NOTICE). Aplikasi ini tidak berafiliasi dengan Cloudflare. WireGuard adalah merek dagang terdaftar Jason A. Donenfeld.
 
-## Kontak
-Instagram/Sosmed: @Nandayogaprdn
+## Kontak Pribadi
+Instagram: @Gaaprdn
+Tiktok: @nyogaprdn
+
+## Kontak Perusahaan
+Prdn.ID@gmail.com
